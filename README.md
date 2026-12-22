@@ -5,9 +5,11 @@
   <img src="docs/brand/logo-dark.svg" width="400" alt="rea-video">
 </picture>
 
-Reverse-engineer any video.
+**逐镜拆解视频，按时间码看清画面、运镜和声音如何配合。**
 
-Shot by shot: was it filmed, AI-generated or coded, and how to remake it.
+Identify filmed, recorded, generated and coded shots. Map cuts, captions, effects and sound cues to a timeline, then compare a remake with the reference frame by frame.
+
+This independent copy of [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) adds [read-only analysis and motion comparison guidance](skills/rea-video/SKILL.md). Ask for an explanation without writing files or calling external models. For motion comparisons, separate subject movement from camera movement and flag lost tracking. Quantitative results require a local tracking tool.
 
 Every breakdown is written in **[VIDEO.md](https://videomd.github.io/videomd/)**, an open format that agents read layer by layer.
 

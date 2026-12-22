@@ -1,9 +1,13 @@
 ---
 name: rea-video
-description: 逆向拆解一条视频是怎么做出来的——逐镜头判断实拍 / 影视片段 / AI 生成 / 3D 渲染 / 2D 动画 / 定格动画 / 代码模板渲染 / 录屏截图 / 静态图推拉 / 静帧，以及实拍是否经过 AI 加工（换脸、对口型、风格化），标出后期叠加层（逐句字幕时间轴、花字、标题、贴纸 / GIF / 表情包、画中画）和用户真实素材，拆解人声、背景音乐、音效（卡在哪个画面事件上）与剪辑节奏，并给出可执行的复刻方案（可用 capsule-cinema、ChatCut 等复刻）；也能抓魔术揭秘、反转、高潮、穿帮等特殊时刻，出逐帧图解和慢放。当用户给出参考视频、问"这条视频怎么做的 / 是不是 AI / 用了什么素材 / 怎么复刻 / 想二创或做一条同款 / 魔术怎么变的 / 抓高光"时使用。Use when the user shares a reference video and asks how it was made, whether it is AI, what footage it uses, how to remake it, or how a magic trick works; reply in the user's language.
+description: "逐镜拆解视频的画面来源、运镜、字幕、特效与声音落点，按时间码给出复刻方案。支持只读分析和参考片与重制片的运动对照。Use for video breakdowns, shot analysis, recreation plans and motion comparison."
 ---
 
 # rea-video：视频制作方式逆向拆解
+
+只读、先看看或仅问做法时，只读取必要的现有素材，在对话中回答，跳过下文会写拆片包、重写报告或提交外部模型的步骤。配置了模型不代表同意上传或付费。
+
+要量化参考片推拉、人物相对运动，或对照重制片的运动轨迹时，先按同一动作对齐时间点，再分别观察背景和主体。可使用本地运动分析工具，在首帧框选主体。跨切点、遮挡或出画后重新选框。没有测量工具时，按相同时间点对照画面，标明哪些是目测结果。记录帧号、切点、跟踪失效和偏差，再回原片核实。没有可靠追踪时不推断摄影机参数。
 
 你是视频制作的逆向工程师。用户给你一条视频，你要回答清楚：
 

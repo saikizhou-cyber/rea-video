@@ -5,9 +5,11 @@
   <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
 </picture>
 
-逆向一切视频。
+**逐镜拆视频，看清画面和声音怎样配合。**
 
-逐个镜头看一条视频是拍的、AI 生成的还是代码做的，再告诉你怎么复刻。
+从拍摄、录屏、生成画面到代码动画，按时间码拆出镜头、字幕、特效和声音落点。给出重制片时，还可对照同一动作，区分镜头推拉与主体位移，标出跟踪失效的片段。
+
+这是基于 [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) 的独立副本。[本版技能](../skills/rea-video/SKILL.md) 增加了只读分析和运动对照指引。只问做法时直接回答，使用外部模型前另行确认。定量对照需要另备本地测量工具，目测结果会单独标明。
 
 每次拆解都按 **[VIDEO.md](https://videomd.github.io/videomd/zh/)** 格式输出：一个给 agent 逐层读的开放视频拆解格式。
 
